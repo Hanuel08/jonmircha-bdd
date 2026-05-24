@@ -1,0 +1,56 @@
+{
+    "peliculas": [
+        {
+            "pelicula_id": 1,
+            "titulo": "Avengers",
+            "estreno": "07/02/2026",
+            "duracion": "2h",
+            "sinopsis": "En un planeta lejano...",
+            "estudio": "AEstudio",
+            "director": "Ted",
+            "elenco": ["Juan", "Pedro"],
+            "poster": "https://images.com/avenger",
+            "trailer": "youtube.com",
+            "pais": "EEUU",
+            "generos": ["accion", "aventura"]
+        }
+    ],
+    "series": [
+        {
+            "serie_id": 2,
+            "titulo": "Stranger Things",
+            "estreno": "07/02/2025",
+            "final": "25/05/2028",
+            "sinopsis": "En una galaxia lejano...",
+            "estudio": "BEstudio",
+            "creador": "Brayan",
+            "elenco": ["Alejandro", "Antonio"],
+            "poster": "https://images.com/stranger",
+            "trailer": "youtube.com",
+            "pais": "EEUU",
+            "generos": ["drama", "aventura"],
+            "temporadas": [
+                {
+                    "temporada_id": 3,
+                    "numero": 4,
+                    "estreno": "07/02/2026",
+                    "titulo": "Barrio Rojo",
+                    "sinopsis": "Erase una vez...",
+                    "poster": "https://images.com/barriorojo",
+                    "trailer": "youtube.com",
+                    "episodios": [
+                        {
+                            "episodio_id": 5,
+                            "numero": 3,
+                            "estreno": "07/02/2026",
+                            "titulo": "Perdido",
+                            "sinopsis": "Juan es el verdadero ladron",
+                            "director": "Alberto",
+                            "duracion": "40m"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

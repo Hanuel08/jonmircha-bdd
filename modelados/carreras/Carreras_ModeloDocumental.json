@@ -1,0 +1,40 @@
+{
+    "carreras": [
+        {
+            "carrera_id": "1",
+            "nombre": "Carrera We Run Mexico 2011",
+            "tipo_carrera": "10K",
+            "fecha": "2011-11-26",
+            "tiempo": "56:59",
+            "mejor_tiempo": false,
+            "altitud": "2250",
+            "lugar": "CDMX",
+            "pais": "Mexico",
+            "foto": "img/carrera-01.jpg"
+        },
+        {
+            "carrera_id": "1",
+            "nombre": "Carrera We Run Mexico 2011",
+            "tipo_carrera": "10K",
+            "fecha": "2011-11-26",
+            "tiempo": "56:59",
+            "mejor_tiempo": false,
+            "altitud": "2250",
+            "lugar": "CDMX",
+            "pais": "Mexico",
+            "foto": "img/carrera-01.jpg"
+        }, 
+        {
+            "carrera_id": "1",
+            "nombre": "Carrera We Run Mexico 2011",
+            "tipo_carrera": "10K",
+            "fecha": "2011-11-26",
+            "tiempo": "56:59",
+            "mejor_tiempo": false,
+            "altitud": "2250",
+            "lugar": "CDMX",
+            "pais": "Mexico",
+            "foto": "img/carrera-01.jpg"
+        }
+    ]
+}

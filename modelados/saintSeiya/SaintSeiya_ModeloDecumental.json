@@ -1,0 +1,40 @@
+{
+    "personajes": [
+        {
+            "personaje_id": 1,
+            "nombre": "Ryuu",
+            "armadura": [2, 4],
+            "signo": "tauro",
+            "nacimiento": "07/02/2026",
+            "pais": "Peru",
+            "entrenamiento": "Mexico",
+            "maestro": ["Pedro"],
+            "ejercito": ["Romano"],
+            "rango": ["teniente"],
+            "fotos": ["https://images.com/images/saint-seiya/personajes/1"],
+            "canonico": true,
+            "tecnica": ["puno de fuerza", "dragon de fuego"],
+            "medios": ["anime"],
+            "franquicias": ["Lost Canvas"]
+        }
+    ],
+    "armadura": [
+        {
+            "armadura_id": 2,
+            "armadura": "pegasus",
+            "armadura_tipo": "dorada",
+            "versiones": [
+                {
+                    "nombre": "Andromedo",
+                    "fotos": ["https://images.com/images/saint-seiya/armadura/1/v2"]
+                }
+            ],
+            "portadores": [
+                {
+                    "nombre": "Andrea",
+                    "foto": ""
+                }
+            ]
+        }
+    ]
+}

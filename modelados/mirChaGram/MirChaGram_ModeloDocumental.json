@@ -1,0 +1,70 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "user_date": "07/02/2026",
+            "user_name": "hanuel0405",
+            "email": "hanuelmartinez@gmail.com",
+            "password": "12345678broHJMG",
+            "phone": "8295057048",
+            "bio": "Le gusta la comer pero no trabajar. Esta gordo",
+            "web": "https://mirchagram.com/users/hanuel0405",
+            "avatar": "https://image.do/images/users/hanuel0405",
+            "birthdate": "07/11/2026",
+            "genre": "Masculino",
+            "country": "Republica Dominicana",
+            "posts": [
+                {
+                    "post_id": 2
+                }
+            ],
+            "comments": [
+                {
+                    "comment_id": 3,
+                    "comment_date": "07/02/2026",
+                    "comment": "Eres un zurdo patetico.",
+                    "post_id": 4
+                }
+            ],
+            "hearts": [
+                {
+                    "heart_id": 6,
+                    "heart_date": "07/02/2026",
+                    "post_id": 7
+                }
+            ],
+            "follows": [
+                {
+                    "follow_id": 8,
+                    "follow_date": "07/02/2026",
+                    "follow_user": 9
+                }
+            ],
+            "followings": [
+                {
+                    "following_id": 10,
+                    "following_date": "07/02/2026",
+                    "following_user": 11
+                }
+            ]
+        }
+    ],
+    "posts": [
+        {
+            "post_id": 4,
+            "post_date": "07/02/2026",
+            "plot": "No se por que el gobierno no me paga todo",
+            "photo": "https://image.do/images/posts/mario09442",
+            "user_id": 5,
+            "hearts": 23
+        }
+    ],
+    "hearts": [
+        {
+            "heart_id": 12,
+            "heart_date": "07/02/2026",
+            "post_id": 13,
+            "user_id": 1
+        }
+    ]
+}
